@@ -1,0 +1,11 @@
+C:\Users\jamil\source\repos\DescontoQuantidade\bin\Debug\DescontoQuantidade.exe.config
+C:\Users\jamil\source\repos\DescontoQuantidade\bin\Debug\DescontoQuantidade.exe
+C:\Users\jamil\source\repos\DescontoQuantidade\bin\Debug\DescontoQuantidade.pdb
+C:\Users\jamil\source\repos\DescontoQuantidade\obj\Debug\DescontoQuantidade.csproj.AssemblyReference.cache
+C:\Users\jamil\source\repos\DescontoQuantidade\obj\Debug\DescontoQuantidade.MainForm.resources
+C:\Users\jamil\source\repos\DescontoQuantidade\obj\Debug\DescontoQuantidade.Properties.Resources.resources
+C:\Users\jamil\source\repos\DescontoQuantidade\obj\Debug\DescontoQuantidade.csproj.GenerateResource.cache
+C:\Users\jamil\source\repos\DescontoQuantidade\obj\Debug\DescontoQuantidade.csproj.CoreCompileInputs.cache
+C:\Users\jamil\source\repos\DescontoQuantidade\obj\Debug\DescontoQuantidade.exe
+C:\Users\jamil\source\repos\DescontoQuantidade\obj\Debug\DescontoQuantidade.pdb
+C:\Users\jamil\source\repos\DescontoQuantidade\obj\Debug\DescontoQuantidade.exe.config
